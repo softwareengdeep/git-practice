@@ -1,0 +1,107 @@
+## Ignore Visual Studio temporary files, build results, and
+## user-specific files for all nested solutions and projects
+
+# Build results
+**/bin/
+**/obj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# User-specific files
+*.rsuser
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Mono Auto Generated Files
+mono_crash.*
+
+# Build log files
+*.log
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Visual Studio
+.vs/
+# VS Code directories
+.vscode/
+
+# Windows shortcuts
+*.lnk
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+*.nuspec
+*.psmdcp
+# NuGet v3 cache
+~/.nuget/packages/
+# Project-specific package folders
+.nuget/
+
+# Rider
+.idea/
+
+# Visual Studio cache
+.vs/
+
+# Test results
+TestResults/
+*.VisualState.xml
+*.cache
+*.coverage
+*.coveragexml
+*.vsp
+*.vspx
+*.sap
+
+# Temporary files
+*.tmp
+*.bak
+
+# Others
+*.dbmdl
+*.bak
+*.tmp
+*.cache
+*.config
+
+# WPF specific (compiled XAML, etc.)
+*.g.cs
+*.g.i.cs
+*.xaml.cs
+
+# Local SQLite DBs or temp files (if used)
+*.db
+*.db-shm
+*.db-wal
+
+# Environment configs (optional)
+.env
+*.env
+
+# Include packages.config-style restore folders (older systems)
+# Comment out if using PackageReference
+# Keep packages.lock.json if needed for reproducible builds
+**/packages/
+packages.lock.json
